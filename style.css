@@ -1,0 +1,143 @@
+
+/* ===== TEAM CROUTON : BLACK & GOLD ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --black: #080808;
+    --card: #151515;
+    --gold: #D4AF62;
+    --white: #F5F2EA;
+    --grey: #B5B5B5;
+}
+
+html {
+    background: var(--black);
+}
+
+body {
+    background: var(--black) !important;
+    color: var(--white) !important;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+    padding: 35px 20px;
+}
+
+/* TITRE */
+
+h1 {
+    text-align: center;
+    color: var(--gold) !important;
+    font-size: 2.5rem;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+}
+
+body > p {
+    text-align: center;
+    color: var(--grey) !important;
+    margin-bottom: 45px;
+}
+
+/* CONTENEUR */
+
+main {
+    max-width: 1000px;
+    width: 100%;
+    margin: auto;
+}
+
+section.membre {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+/* CARTES */
+
+section.membre article {
+    background: var(--card) !important;
+    border: 1px solid rgba(212, 175, 98, 0.3);
+    border-radius: 12px;
+    padding: 16px;
+    min-width: 0;
+    transition: 0.3s ease;
+}
+
+section.membre article:hover {
+    border-color: var(--gold);
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px rgba(212, 175, 98, 0.08);
+}
+
+/* PHOTOS */
+
+section.membre article img {
+    width: 100%;
+    height: 155px;
+    display: block;
+    object-fit: contain;
+    object-position: center;
+    background: #0B0B0B;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+/* NOMS */
+
+section.membre article h2 {
+    color: var(--gold) !important;
+    font-size: 1.15rem;
+    margin-bottom: 9px;
+}
+
+/* INFORMATIONS */
+
+section.membre article p {
+    color: var(--grey) !important;
+    font-size: 0.88rem;
+    line-height: 1.6;
+    margin-bottom: 5px;
+}
+
+/* ROLE */
+
+section.membre article p:first-of-type {
+    color: var(--white) !important;
+    font-weight: 600;
+}
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    color: var(--grey) !important;
+    border-top: 1px solid #30291D;
+    margin-top: 50px;
+    padding: 25px;
+}
+
+/* TELEPHONE */
+
+@media (max-width: 650px) {
+    body {
+        padding: 25px 14px;
+    }
+
+    h1 {
+        font-size: 1.8rem;
+    }
+
+    section.membre {
+        grid-template-columns: 1fr;
+    }
+
+    section.membre article img {
+        height: 190px;
+    }
+}
